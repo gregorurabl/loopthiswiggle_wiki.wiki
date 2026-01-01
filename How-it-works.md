@@ -1,6 +1,8 @@
 ### 1. Select Your Property (or Multiple Properties)
 Choose any numeric keyframeable property in the timeline.
 
+<img width="765" height="43" alt="grafik" src="https://github.com/user-attachments/assets/10c3716e-1890-470d-a175-24a4511a6e1c" />
+
 Examples include:
 - **Transform properties**: Position, Scale, Rotation, Opacity, Anchor Point
 - **Effect controls**: Gaussian Blur Blurriness, Color Balance RGB, Lens Distortion Amount
@@ -16,6 +18,9 @@ Notes:
 
 ### 2. Open the Loop This! Wiggle Dockable Panel
 Fully ScriptUI-based and dockable inside the AE interface.
+
+<img width="458" height="135" alt="grafik" src="https://github.com/user-attachments/assets/dc556f0a-3dc6-43bd-8c49-c1fdf7878a4f" />
+
 
 ### 3. Set Start / End Times
 Loop This! Wiggle offers multiple ways to define your animation's time range:
@@ -34,6 +39,9 @@ Additional behavior:
 ---
 
 #### Quick Buttons
+
+<img width="199" height="109" alt="grafik" src="https://github.com/user-attachments/assets/21f5e5e1-fcb5-401e-809a-f840f584f1d8" />
+
 
 **Composition-Based Buttons:**
 - **Comp In:** Sets Start time to composition start (usually 0s)
@@ -89,6 +97,9 @@ You want wiggle from frame 100 to frame 200:
 
 #### Validation
 
+<img width="376" height="164" alt="grafik" src="https://github.com/user-attachments/assets/1ef128e9-c7c4-4545-989c-e52dcc654004" />
+
+
 All buttons respect the same validation rules:
 - Times can extend beyond composition boundaries (with confirmation)
 - Start must be less than End
@@ -99,6 +110,10 @@ All buttons respect the same validation rules:
 ---
 
 ### 4. Enter Frequency and Amplitude for X, Y, Z
+
+<img width="457" height="154" alt="grafik" src="https://github.com/user-attachments/assets/4c064b5e-0902-4086-ac8e-be77e465454a" />
+
+
 - Independent control per axis
 - Any axis can be disabled entirely
 - Frequency controls wiggles per second (higher = faster motion)
@@ -113,15 +128,26 @@ Common use cases:
 - Position inside the frame
 
 ### 6. Choose Your Noise Type
+
+<img width="171" height="116" alt="grafik" src="https://github.com/user-attachments/assets/f8981dcd-dbbe-4231-8f75-ea8a2fa79651" />
+
+
 - **Multi-Frequency (Perlin)**: Organic, layered motion
 - **AE-Style (Random Walk)**: Clean, single-frequency wiggle
 - **Octaves slider (1–8)**: Controls motion complexity (Perlin only)
 
 ### 7. Input a Seed Value
+
+<img width="315" height="64" alt="grafik" src="https://github.com/user-attachments/assets/0f2bdd1e-e69b-4ddd-9e89-6262d54a350d" />
+
+
 - Same seed = same animation every time
 - Guarantees identical results between baked keyframes and live expressions
 
 ### 8. Choose Loop Mode
+
+<img width="441" height="96" alt="grafik" src="https://github.com/user-attachments/assets/46dbc36d-ee76-4a95-9943-921a4c0d5401" />
+
 
 #### Chain
 Wiggle fades in from the base animation at the start and fades back to the base animation at the end.  
@@ -136,6 +162,10 @@ The wiggle returns to the property value at composition start.
 Designed for animations that must loop seamlessly when the entire composition repeats.
 
 ### 9. Choose Expression or Bake Mode
+
+<img width="444" height="41" alt="grafik" src="https://github.com/user-attachments/assets/16ab38d0-ccdb-4656-aa24-92618b660096" />
+
+
 - **Expression**: Real-time calculation inside AE
 - **Bake**: Keyframes generated via the same engine, guaranteeing identical results
 
