@@ -17,6 +17,56 @@
 
 ---
 
+## Self-Loop: The Precomp Extraction Workflow
+
+### Scenario: Extract Looping Segment from Long Animation
+
+#### Setup
+You animated a character for 60 seconds.  
+At seconds 20–25, the character performs a “thinking” gesture you want to loop indefinitely.
+
+#### Workflow
+1. Create a precomp of the full animation (60s comp)
+2. In the precomp, select the property (e.g., Head Position)
+3. Set **Start = 20s**, **End = 25s**
+4. Use **Self-Loop mode** (default)
+5. Generate Expression or Bake
+6. Duplicate the precomp and name it `Thinking_Loop`
+7. In `Thinking_Loop`, delete frames **0–20** and **25–60**
+8. Set comp duration to **5s** (25s − 20s)
+9. Adjust layer in/out points accordingly
+
+#### Result
+You now have a standalone 5-second comp that loops perfectly.  
+The wiggle returns to its own starting value (T2), not to composition start (T0).
+
+#### Why Comp Loop Wouldn’t Work
+Comp Loop would return to the value at second 0 (start of the 60s animation), not to second 20.  
+This would cause a visible jump.
+
+---
+
+## Scenario: Nested Looping Elements
+
+### Setup
+You are building a scene with a looping background element (floating particle) nested in a larger composition.
+
+### Workflow
+1. Create precomp **`FloatingParticle`** (8s duration)
+2. Animate particle Position from 0–8s using **Self-Loop mode**
+3. Nest the precomp into the main comp (60s duration)
+4. Enable time remapping on the precomp layer
+5. Set speed to loop the 8s segment
+
+### Result
+The particle loops seamlessly within its own 8-second timeframe, while the main comp continues its 60-second animation.
+
+### Why Self-Loop Is Essential
+The particle’s loop (T2 = 0s, T3 = 8s) is independent of the main comp timeline.  
+Comp Loop would fail because the main comp is 60s, not 8s.
+
+---
+
 ### Self-Loop Mode Examples
 
 **Extracting looping segments from long animations:**
