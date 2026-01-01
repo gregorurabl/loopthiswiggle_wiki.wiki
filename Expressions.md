@@ -337,3 +337,267 @@ The parser **cannot** recover:
 
 **Workaround for disabled axes:**  
 After loading, manually uncheck axes that should remain static. The parser assumes all non-zero amplitudes indicate enabled axes, but cannot detect disabled axes stored as zero.
+
+# Seed Mode – Movement Variation Control
+
+The **Seed** is the starting value for the random number generator.  
+**Identical seed = identical movement pattern.**
+
+---
+
+### Individual (Default)
+Layer 1 Position: Seed 1
+Layer 1 Rotation: Seed 2
+Layer 2 Position: Seed 3
+Layer 2 Rotation: Seed 4
+
+
+- Each property receives a different seed *(Base Seed + Index)*
+- **Result:** Every property moves completely differently
+- **Use Case:** Maximum variation, organic-looking movements
+
+---
+
+### Shared
+Layer 1 Position: Seed 1
+Layer 1 Rotation: Seed 1
+Layer 2 Position: Seed 1
+Layer 2 Rotation: Seed 1
+
+
+- All properties use the same seed
+- **Result:** All properties move identically (scaled by amplitude)
+- **Use Case:** Synchronized movements, unified “rhythm”
+- **Note:** Only mode guaranteeing reproducible results
+
+---
+
+### Sequential
+Layer 1 Position: Seed 1
+Layer 1 Rotation: Seed 101
+Layer 2 Position: Seed 201
+Layer 2 Rotation: Seed 301
+
+
+- Seeds increment in steps of 100 *(Base Seed + Index × 100)*
+- **Result:** Similar but recognizably different movements
+- **Use Case:** Controlled variation with discernible patterns
+
+---
+
+### Random
+Layer 1 Position: Seed 1 + random(0–10000)
+Layer 1 Rotation: Seed 1 + random(0–10000)
+Layer 2 Position: Seed 1 + random(0–10000)
+Layer 2 Rotation: Seed 1 + random(0–10000)
+
+- Completely random seeds for each property
+- **Result:** Maximum unpredictability
+- **Use Case:** Chaotic, unstructured movements
+
+---
+
+## Time Offset – Layer Timing Control
+
+### None (Default)
+Layer 1: Start 0s, End 10s
+Layer 2: Start 0s, End 10s
+Layer 3: Start 0s, End 10s
+
+
+- All layers start and end simultaneously
+- **Result:** Synchronous animation of all elements
+
+---
+
+### Layer Index × 0.1s
+Layer 1 (Index 0): Start 0.0s, End 10.0s
+Layer 2 (Index 1): Start 0.1s, End 10.1s
+Layer 3 (Index 2): Start 0.2s, End 10.2s
+
+
+- Each higher layer starts 0.1 seconds later
+- **Result:** “Waterfall” effect, staggered animation
+- **Use Case:** Sequential buildup, domino-like effects
+
+---
+
+### Random
+Layer 1: Start -0.05s, End 9.95s
+Layer 2: Start +0.23s, End 10.23s
+Layer 3: Start -0.12s, End 9.88s
+
+
+- Random offset of ±0.25 seconds for each layer
+- **Result:** Slightly offset but unpredictable starts
+- **Use Case:** Organic, non-mechanical timing
+
+---
+
+## Practical Combinations
+
+| Scenario | Seed Mode | Time Offset | Result |
+|--------|-----------|-------------|--------|
+| Synchronized groups (e.g., dancers) | Shared | None | Identical, simultaneous motion |
+| Organic swarm (e.g., fish school) | Individual | Random | Unique motion with natural timing |
+| Mechanical sequences (e.g., gears) | Sequential | Layer Index × 0.1s | Ordered, offset movement |
+| Chaos / explosions (e.g., debris) | Random | Random | Maximum unpredictability |
+
+---
+
+## Workflow Tips
+
+1. **Start Simple**  
+   Begin with default settings (Individual / None)
+2. **Preview First**  
+   Use *Generate Expression* before baking
+3. **Layer Order Matters**  
+   Time offset is based on layer stack order
+4. **Performance**  
+   Preview with fewer properties, batch process later
+5. **Reproducibility**  
+   Note your seed value to recreate results
+
+---
+
+## Manual Expression Editing
+
+After generating an expression, you can manually edit animation parameters directly in After Effects’ **Expression Editor** without regenerating.
+
+---
+
+### Editable Parameters Section
+
+```javascript
+// ===== USER EDITABLE VARIABLES =====
+var t0=4.200000;          // Start Time
+var t1=7.200000;          // End Time
+var freq=10.000000;       // Frequency (wiggles per second)
+var ax=5.000000;          // X Amplitude
+var ay=5.000000;          // Y Amplitude
+var az=0.000000;          // Z Amplitude
+var cminX=-50.000000;     // X Clamp Min
+var cmaxX=50.000000;      // X Clamp Max
+var cminY=-30.000000;     // Y Clamp Min
+var cmaxY=30.000000;      // Y Clamp Max
+var cminZ=-30.000000;     // Z Clamp Min
+var cmaxZ=30.000000;      // Z Clamp Max
+var seed=25717;           // Random Seed
+var octaves=5;            // Octaves (Perlin mode only)
+var mode=0;               // 0=Perlin, 1=Random Walk
+var fps=25.00;            // Frame Rate
+// ==================================
+```
+
+Editable Parameters Reference
+=============================
+
+**Time Range**  
+- `t0` – Start time (in seconds, relative to composition start)  
+- `t1` – End time (in seconds, relative to composition start)  
+
+**Animation Intensity**  
+- `ax` – X-axis amplitude (horizontal movement range)  
+- `ay` – Y-axis amplitude (vertical movement range)  
+- `az` – Z-axis amplitude (depth movement range, 3D properties only)  
+
+**Movement Constraints**  
+- `cminX` / `cmaxX` – Minimum / maximum X-axis offset limits  
+- `cminY` / `cmaxY` – Minimum / maximum Y-axis offset limits  
+- `cminZ` / `cmaxZ` – Minimum / maximum Z-axis offset limits  
+
+**Motion Character**  
+- `freq` – Frequency (number of wiggles per second)  
+- `seed` – Random seed (change for different motion patterns)  
+- `mode` – Noise algorithm (0 = Multi-Frequency/Perlin, 1 = AE-Style/Random Walk)  
+- `octaves` – Detail level for Perlin noise (1-8, ignored in mode=1)  
+
+**Technical**  
+- `fps` – Composition frame rate (used for loop calculations)  
+
+**Loop Behavior:**
+- `loopMode` -- Loop behavior mode:
+  - `0` = Chain Mode (fades to base curve)
+  - `1` = Self-Loop Mode (returns to T2, **default**)
+  - `2` = Comp Loop Mode (returns to T0)
+
+**Common Edits:**
+
+```javascript
+// Switch from Self-Loop to Chain:
+var loopMode=1; → var loopMode=0;
+
+// Switch to Comp Loop:
+var loopMode=1; → var loopMode=2;
+
+// Try Self-Loop after using Chain:
+var loopMode=0; → var loopMode=1;
+```
+
+**Important:** Changing `loopMode` affects how the animation loops. See "Loop Behavior Modes" chapter for detailed explanations.
+
+Editing Best Practices
+----------------------
+
+**Quick Tweaks:**  
+- Adjust `freq` to speed up or slow down the wiggle  
+- Change `seed` to try different motion patterns  
+- Modify amplitude values (`ax`, `ay`, `az`) to scale movement intensity  
+- Fine-tune time range (`t0`, `t1`) to shift or extend animation  
+
+**Algorithm Switching:**
+```javascript
+// Switch from Perlin to Random Walk:
+var mode=0;  →  var mode=1;
+
+// Switch back and increase detail:
+var mode=1;       →  var mode=0;
+var octaves=5;    →  var octaves=7;
+```
+
+**Common Edits:**
+```javascript
+// Make wiggle twice as fast:
+var freq=10.000000;  →  var freq=20.000000;
+
+// Reduce horizontal movement by half:
+var ax=50.000000;  →  var ax=25.000000;
+
+// Try completely different motion:
+var seed=12345;  →  var seed=99999;
+
+// Increase Perlin complexity:
+var octaves=3;  →  var octaves=6;
+```
+
+# Regenerating vs. Manual Editing
+
+## When to Edit Manually
+- Small parameter adjustments
+- Testing different seeds or frequencies
+- Fine-tuning amplitude or clamp values
+- Experimenting with octaves or noise mode
+
+## When to Regenerate
+- Major structural changes (time range shifts across multiple properties)
+- Switching between 1D / 2D / 3D properties
+- Enabling / disabling axes (X / Y / Z checkboxes)
+- Batch applying to multiple properties
+
+---
+
+# Important Notes
+
+## Do Not Edit
+- Any code below the `// ==================================` line
+- The noise functions (`h3`, `p3`, `tb`, `wigglePath`, etc.)
+- Loop transition logic
+- Dimension-aware return statements
+
+> Modifying these sections may break the expression.
+
+## Expression Persistence
+Manual edits persist until you regenerate or modify the expression through other means.
+
+## Undo Support
+After Effects' standard undo (`Ctrl+Z` / `Cmd+Z`) works with expression edits.
