@@ -6,6 +6,8 @@
 
 [Understanding Noise Types](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Understanding-Noise-Types)
 
+[Loop Modes & Safety Features]( https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Loop-Modes-&-Safety-Features)
+
 [Loop Behaviour & Chaining](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Loop-Behavior-&-Chaining)
 
 [Multi-Property Mode](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Multi%E2%80%90Property-Mode)
