@@ -1,4 +1,4 @@
-<img width="4321" height="4320" alt="grafik" src="https://github.com/user-attachments/assets/a018f228-cbcf-4bc1-bd8e-c57f847ff5df" />
+![Loop This! Wiggle Logo](https://github.com/user-attachments/assets/a018f228-cbcf-4bc1-bd8e-c57f847ff5df)
 
 <h1 style="text-align: center;">Seamless wiggle loops with absolutely reproducible randomness</h1>
 
