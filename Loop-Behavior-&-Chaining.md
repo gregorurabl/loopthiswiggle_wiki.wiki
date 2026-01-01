@@ -101,28 +101,6 @@ If blocks use different seeds, transitions are smooth but individual blocks may 
 
 ---
 
-## Seamless Time Continuation (Advanced)
-
-When using identical seeds and settings, adjacent time ranges create mathematically continuous motion.
-
-**Requirements:**
-- Same seed across segments
-- Same noise settings (type, octaves, frequency)
-- Continuous time ranges (End₁ = Start₂)
-- Use Bake Mode for best results
-
-**Example:**
-- Segment 1: Bake 0-5s, Seed 42, Self-Loop
-- Segment 2: Bake 5-10s, Seed 42, Self-Loop
-- Result: Motion at 5s is identical in both segments → perfect continuation
-
-**Use Cases:**
-- Modular loop building (intro, main, outro)
-- Pre-comp workflows (nested compositions)
-- Iterative animation (extend later without breaking existing parts)
-
----
-
 # Best Practices
 
 **For self-contained loops:**
