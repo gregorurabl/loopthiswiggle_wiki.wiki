@@ -8,6 +8,8 @@
 
 [Loop Behaviour & Chaining](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Loop-Behavior-&-Chaining)
 
+[Multi-Property Mode](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Multi%E2%80%90Property-Mode)
+
 [Timecode](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Timecode)
 
 [Expressions](https://github.com/gregorurabl/loopthiswiggle_wiki/wiki/Expressions)
