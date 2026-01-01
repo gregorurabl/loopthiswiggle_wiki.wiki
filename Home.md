@@ -19,3 +19,17 @@ The result: perfectly seamless, **100% reproducible loops** from something inher
 <p align="center" width="100%">
 <img width="486" height="914" alt="grafik" src="https://github.com/user-attachments/assets/94fe9a06-49da-4a0c-ab13-3465f48536d1" />
 </p>
+
+---
+
+
+## Support & Resources
+- Documentation: This manual  
+- Other Products: [aescripts.com/authors/gregor-urabl](https://aescripts.com/authors/gregor-urabl/)  
+- Support: Available through [aescripts.com](https://aescripts.com)
+
+---
+
+**Loop This! Wiggle V1.0**  
+© 2025 Gregor Urabl  
+[https://gregorurabl.at](https://gregorurabl.at)
