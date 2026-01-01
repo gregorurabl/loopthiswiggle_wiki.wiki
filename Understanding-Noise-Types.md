@@ -230,6 +230,10 @@ Higher frequencies mean faster time-based sampling. Perlin's grid can't keep up 
 
 **This is a fundamental mathematical limitation, not a software bug.**
 
+Both noise systems are **time-based**, not keyframe-based.  
+The value at time `t` depends only on `t` and the seed—not on neighboring keyframes.
+
+Same seed + same time = same value, always.
 ---
 
 ### Summary
@@ -246,12 +250,3 @@ Higher frequencies mean faster time-based sampling. Perlin's grid can't keep up 
 
 - Want it to feel **alive and organic**? → **Multi-Frequency (Perlin)**
 - Want it to feel **clean and controlled**? → **AE-Style (Random Walk)**
-
----
-
-### Technical Note
-
-Both noise systems are **time-based**, not keyframe-based.  
-The value at time `t` depends only on `t` and the seed—not on neighboring keyframes.
-
-Same seed + same time = same value, always.
