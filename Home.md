@@ -1,6 +1,8 @@
 ![Loop This! Wiggle Logo](https://github.com/user-attachments/assets/a018f228-cbcf-4bc1-bd8e-c57f847ff5df)
 
-<h1 style="text-align: center;">Seamless wiggle loops with absolutely reproducible randomness</h1>
+<h1 align="center" width="100%">
+Seamless wiggle loops with absolutely reproducible randomness
+</h1>
 
 **Manual V1.0**  
 by Gregor Urabl  
@@ -12,3 +14,8 @@ by Gregor Urabl
 
 **Loop This! Wiggle** generates loopable wiggle motion—via expressions or baked keyframes—based on seeded randomness.  
 The result: perfectly seamless, **100% reproducible loops** from something inherently unpredictable.
+<br>
+<br>
+<p align="center" width="100%">
+<img width="486" height="914" alt="grafik" src="https://github.com/user-attachments/assets/94fe9a06-49da-4a0c-ab13-3465f48536d1" />
+</p>
