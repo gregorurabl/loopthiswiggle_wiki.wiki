@@ -1,0 +1,1 @@
+Copyright © [Gregor Urabl](https://gregorurabl.at)
