@@ -1,11 +1,8 @@
-
-## Key Features
-
 ### Dockable ExtendScript Panel
-Stays right inside your AE workspace, no floating scripts to manage.
+_Loop This! Wiggle_ stays right inside your AE workspace, no floating scripts to manage.
 
 ### Universal Property Support
-Works with any numeric keyframeable property. If it has a stopwatch icon and accepts numbers (not colors, text, or paths), it's compatible.
+It works with any numeric keyframeable property. If it has a stopwatch icon and accepts numbers (not colors, text, or paths), it's compatible.
 
 Supported examples include:
 - Transform properties (Position, Scale, Rotation)
