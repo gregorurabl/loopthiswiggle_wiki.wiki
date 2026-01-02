@@ -167,6 +167,12 @@ Layer 1 Rotation: Seed 2
 Layer 2 Position: Seed 3
 Layer 2 Rotation: Seed 4
 
+<img width="1774" height="601" alt="grafik" src="https://github.com/user-attachments/assets/4c195ec0-41ee-4fad-88dd-cf305fa448fd" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Individual Seeds without Time Offset.
+
+
+
 
 - Each property receives a different seed *(Base Seed + Index)*
 - **Result:** Every property moves completely differently
@@ -179,6 +185,13 @@ Layer 1 Position: Seed 1
 Layer 1 Rotation: Seed 1
 Layer 2 Position: Seed 1
 Layer 2 Rotation: Seed 1
+
+<img width="1775" height="599" alt="grafik" src="https://github.com/user-attachments/assets/af4d99ce-ffed-4bf7-903e-18b176543ce0" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Shared Seed with Layer Index x 0.1s Time Offset to showcase that all 4 layers are animated identically.
+
+
+
 
 
 - All properties use the same seed
@@ -194,6 +207,12 @@ Layer 1 Rotation: Seed 101
 Layer 2 Position: Seed 201
 Layer 2 Rotation: Seed 301
 
+<img width="1776" height="605" alt="grafik" src="https://github.com/user-attachments/assets/c2438e02-357e-4cb6-a792-07572281097e" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Sequential Seed without Time Offset.
+
+
+
 
 - Seeds increment in steps of 100 *(Base Seed + Index × 100)*
 - **Result:** Similar but recognizably different movements
@@ -206,6 +225,18 @@ Layer 1 Position: Seed 1 + random(0–10000)
 Layer 1 Rotation: Seed 1 + random(0–10000)
 Layer 2 Position: Seed 1 + random(0–10000)
 Layer 2 Rotation: Seed 1 + random(0–10000)
+
+<img width="1770" height="597" alt="grafik" src="https://github.com/user-attachments/assets/98d21746-4b0b-40c0-a39c-58d2a9c7a9aa" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Random Seed without Time Offset.
+
+
+
+<img width="1770" height="603" alt="grafik" src="https://github.com/user-attachments/assets/50c4b120-2f84-4203-9e57-e4255f4ed910" />
+Same Settings but another generation with Random Seed.
+
+
+
 
 - Completely random seeds for each property
 - **Result:** Maximum unpredictability
