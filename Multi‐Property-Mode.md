@@ -171,9 +171,6 @@ Layer 2 Rotation: Seed 4
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
 Individual Seeds without Time Offset.
 
-
-
-
 - Each property receives a different seed *(Base Seed + Index)*
 - **Result:** Every property moves completely differently
 - **Use Case:** Maximum variation, organic-looking movements
@@ -190,10 +187,6 @@ Layer 2 Rotation: Seed 1
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
 Shared Seed with Layer Index x 0.1s Time Offset to showcase that all 4 layers are animated identically.
 
-
-
-
-
 - All properties use the same seed
 - **Result:** All properties move identically (scaled by amplitude)
 - **Use Case:** Synchronized movements, unified “rhythm”
@@ -207,12 +200,9 @@ Layer 1 Rotation: Seed 101
 Layer 2 Position: Seed 201
 Layer 2 Rotation: Seed 301
 
-<img width="1776" height="605" alt="grafik" src="https://github.com/user-attachments/assets/c2438e02-357e-4cb6-a792-07572281097e" />
+<img width="1768" height="597" alt="grafik" src="https://github.com/user-attachments/assets/e72542c1-b45e-4246-8a58-8283d850083a" />
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
 Sequential Seed without Time Offset.
-
-
-
 
 - Seeds increment in steps of 100 *(Base Seed + Index × 100)*
 - **Result:** Similar but recognizably different movements
@@ -230,13 +220,8 @@ Layer 2 Rotation: Seed 1 + random(0–10000)
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
 Random Seed without Time Offset.
 
-
-
 <img width="1770" height="603" alt="grafik" src="https://github.com/user-attachments/assets/50c4b120-2f84-4203-9e57-e4255f4ed910" />
 Same Settings but another generation with Random Seed.
-
-
-
 
 - Completely random seeds for each property
 - **Result:** Maximum unpredictability
@@ -254,6 +239,9 @@ Layer 1: Start 0s, End 10s
 Layer 2: Start 0s, End 10s
 Layer 3: Start 0s, End 10s
 
+<img width="1770" height="599" alt="grafik" src="https://github.com/user-attachments/assets/8af4e61f-ffa9-4861-8176-8247f60efb14" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Shared Seed without Time Offset.
 
 - All layers start and end simultaneously
 - **Result:** Synchronous animation of all elements
@@ -266,6 +254,10 @@ Layer 2 (Index 1): Start 0.1s, End 10.1s
 Layer 3 (Index 2): Start 0.2s, End 10.2s
 
 
+<img width="1775" height="599" alt="grafik" src="https://github.com/user-attachments/assets/af4d99ce-ffed-4bf7-903e-18b176543ce0" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Shared Seed with Layer Index x 0.1s Time Offset.
+
 - Each higher layer starts 0.1 seconds later
 - **Result:** “Waterfall” effect, staggered animation
 - **Use Case:** Sequential buildup, domino-like effects
@@ -276,7 +268,6 @@ Layer 3 (Index 2): Start 0.2s, End 10.2s
 Layer 1: Start -0.05s, End 9.95s
 Layer 2: Start +0.23s, End 10.23s
 Layer 3: Start -0.12s, End 9.88s
-
 
 - Random offset of ±0.25 seconds for each layer
 - **Result:** Slightly offset but unpredictable starts
