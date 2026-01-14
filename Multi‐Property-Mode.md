@@ -185,7 +185,7 @@ Layer 1 Rotation: Seed 1<br>
 Layer 2 Position: Seed 1<br>
 Layer 2 Rotation: Seed 1<br>
 
-<img width="1775" height="599" alt="grafik" src="https://github.com/user-attachments/assets/af4d99ce-ffed-4bf7-903e-18b176543ce0" />
+<img width="1765" height="602" alt="grafik" src="https://github.com/user-attachments/assets/53a0a513-b2d0-474d-938f-83d905e97f17" />
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
 Shared Seed with Layer Index x 0.1s Time Offset to showcase that all 4 layers are animated identically.
 <br>
@@ -245,9 +245,6 @@ Same Settings but another generation with Random Seed.
 
 
 ### None (Default)<br>
-Layer 1: Start 0s, End 10s<br>
-Layer 2: Start 0s, End 10s<br>
-Layer 3: Start 0s, End 10s<br>
 
 <img width="1770" height="599" alt="grafik" src="https://github.com/user-attachments/assets/8af4e61f-ffa9-4861-8176-8247f60efb14" />
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
@@ -261,12 +258,8 @@ Shared Seed without Time Offset.
 ---
 
 ### Layer Index × 0.1s<br>
-Layer 1 (Index 0): Start 0.0s, End 10.0s<br>
-Layer 2 (Index 1): Start 0.1s, End 10.1s<br>
-Layer 3 (Index 2): Start 0.2s, End 10.2s<br>
 
-
-<img width="1775" height="599" alt="grafik" src="https://github.com/user-attachments/assets/af4d99ce-ffed-4bf7-903e-18b176543ce0" />
+<img width="1765" height="602" alt="grafik" src="https://github.com/user-attachments/assets/53a0a513-b2d0-474d-938f-83d905e97f17" />
 4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
 Shared Seed with Layer Index x 0.1s Time Offset.
 <br>
@@ -279,9 +272,12 @@ Shared Seed with Layer Index x 0.1s Time Offset.
 ---
 
 ### Random
-Layer 1: Start -0.05s, End 9.95s<br>
-Layer 2: Start +0.23s, End 10.23s<br>
-Layer 3: Start -0.12s, End 9.88s<br>
+
+<img width="1765" height="610" alt="grafik" src="https://github.com/user-attachments/assets/c1e870d1-a8fc-4a1f-8ec0-7c312605cfa2" />
+4 Random Walk wiggles additive baked on identical base curves with X=100, Y=100, 2 Wiggles/sec in Self Loop Mode from 0:00:02:00 to 0:00:07:00.
+Shared Seed with Random Time Offset.
+<br>
+<br>
 
 - Random offset of ±0.25 seconds for each layer
 - **Result:** Slightly offset but unpredictable starts
